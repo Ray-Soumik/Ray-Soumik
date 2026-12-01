@@ -2,7 +2,7 @@
 
 1st-year **B.Tech CSE** student building strong fundamentals in **C, Systems Programming, and DSA**.
 
-- 🔭 Currently working through [c-systems-100](https://github.com/YOUR_USERNAME/c-systems-100) — 100 C challenges from bare-metal basics to OS & emulation.
+- 🔭 Currently working through [c-systems-100](https://github.com/Ray-Soumik/c-systems-100) — 100 C challenges from bare-metal basics to OS & emulation.
 - 🌱 Learning: C, Data Structures & Algorithms, and Git.
 - 🎯 Goal: Build real, low-level projects and solve problems consistently.
 
