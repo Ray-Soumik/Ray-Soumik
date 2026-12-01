@@ -1,4 +1,4 @@
-### Hi, I'm [Your Name] 👋
+### Hi, I'm Soumik Ray 👋
 
 1st-year **B.Tech CSE** student building strong fundamentals in **C, Systems Programming, and DSA**.
 
